@@ -1,4 +1,4 @@
-# Estudios de vivienda: Paraguay — Aptología (1943 estudios)
+# Estudios de vivienda: Paraguay — Aptología (1944 estudios)
 
 Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enlaza al estudio completo, con CSV y JSON descargables.
 
@@ -390,6 +390,7 @@ Estudios originales con datos abiertos (CC BY 4.0) de Aptología. Cada ficha enl
 - [Venta en Asunción (Paraguay) vs Surrey (Canadá): Surrey (Canadá) es 3,7 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-paraguay-7d7552.readthedocs.io/es/latest/comparar-venta-asuncion-py-vs-surrey-ca) — estudio: <https://www.aptologia.com/estudios/comparar-venta-asuncion-py-vs-surrey-ca>
 - [Venta en Asunción (Paraguay) vs São Caetano do Sul (Brasil): São Caetano do Sul (Brasil) es 1,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-paraguay-7d7552.readthedocs.io/es/latest/comparar-venta-asuncion-py-vs-sao-caetano-do-sul-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-asuncion-py-vs-sao-caetano-do-sul-br>
 - [Venta en Asunción (Paraguay) vs São Paulo (Brasil): Asunción (Paraguay) es 1,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-paraguay-7d7552.readthedocs.io/es/latest/comparar-venta-asuncion-py-vs-sao-paulo-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-asuncion-py-vs-sao-paulo-br>
+- [Venta en Asunción (Paraguay) vs São Vicente (Brasil): Asunción (Paraguay) es 2,5 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-paraguay-7d7552.readthedocs.io/es/latest/comparar-venta-asuncion-py-vs-sao-vicente-br) — estudio: <https://www.aptologia.com/estudios/comparar-venta-asuncion-py-vs-sao-vicente-br>
 - [Venta en Asunción (Paraguay) vs Talca (Chile): Asunción (Paraguay) es 1,0 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-paraguay-7d7552.readthedocs.io/es/latest/comparar-venta-asuncion-py-vs-talca-cl) — estudio: <https://www.aptologia.com/estudios/comparar-venta-asuncion-py-vs-talca-cl>
 - [Venta en Asunción (Paraguay) vs Tavira (Portugal): Tavira (Portugal) es 3,6 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-paraguay-7d7552.readthedocs.io/es/latest/comparar-venta-asuncion-py-vs-tavira-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-asuncion-py-vs-tavira-pt>
 - [Venta en Asunción (Paraguay) vs Tomar (Portugal): Tomar (Portugal) es 1,8 veces más cara en dólares (diciembre de 2026)](https://aptologia-aptologia-docs-paraguay-7d7552.readthedocs.io/es/latest/comparar-venta-asuncion-py-vs-tomar-pt) — estudio: <https://www.aptologia.com/estudios/comparar-venta-asuncion-py-vs-tomar-pt>
